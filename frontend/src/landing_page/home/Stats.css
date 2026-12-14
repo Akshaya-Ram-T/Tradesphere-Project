@@ -1,0 +1,93 @@
+.stats-section {
+  padding: 78px 0 54px;
+  color: #424242;
+}
+
+.stats-section .stats-container {
+  max-width: 1120px;
+}
+
+.stats-section .stats-title {
+  margin-bottom: 38px;
+  font-size: 34px;
+  line-height: 1.25;
+  font-weight: 600;
+  color: #1f1f24;
+}
+
+.stats-section .stats-item {
+  margin-bottom: 26px;
+}
+
+.stats-section .stats-item h2 {
+  margin-bottom: 8px;
+  font-size: 27px;
+  line-height: 1.25;
+  font-weight: 600;
+  color: #20202a;
+}
+
+.stats-section .stats-item p {
+  margin: 0;
+  max-width: 520px;
+  font-size: 17px;
+  line-height: 1.55;
+  color: #6c6c73;
+}
+
+.stats-section .ecosystem-column {
+  padding-left: 25px;
+}
+
+.stats-section .ecosystem-image {
+  display: block;
+  width: 100%;
+  max-width: 530px;
+  height: auto;
+  margin: 2px auto 12px;
+}
+
+.stats-section .explore-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 2px;
+  color: #387ed1;
+  font-size: 17px;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.stats-section .explore-link i {
+  font-size: 13px;
+}
+
+@media (max-width: 991px) {
+  .stats-section {
+    padding: 56px 0 40px;
+  }
+
+  .stats-section .ecosystem-column {
+    padding-left: 12px;
+  }
+}
+
+@media (max-width: 767px) {
+  .stats-section {
+    padding: 40px 16px 32px;
+  }
+
+  .stats-section .stats-title {
+    margin-bottom: 28px;
+    font-size: 30px;
+  }
+
+  .stats-section .stats-item h2 {
+    font-size: 23px;
+  }
+
+  .stats-section .ecosystem-column {
+    margin-top: 24px;
+    padding-left: 12px;
+  }
+}
